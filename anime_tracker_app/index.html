@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>アニメ視聴管理</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="manifest" href="manifest.json" />
+</head>
+<body>
+  <header>
+    <h1>📺 アニメ視聴管理</h1>
+    <button id="addBtn">＋ 作品追加</button>
+  </header>
+
+  <main>
+    <ul id="animeList"></ul>
+  </main>
+
+  <div id="modal" class="hidden">
+    <div class="modal-content">
+      <h2>作品を追加</h2>
+      <input id="titleInput" type="text" placeholder="タイトル" />
+      <select id="statusInput">
+        <option value="未視聴">未視聴</option>
+        <option value="視聴中">視聴中</option>
+        <option value="完了">完了</option>
+      </select>
+      <textarea id="memoInput" placeholder="メモ"></textarea>
+      <button id="saveBtn">保存</button>
+      <button id="cancelBtn">キャンセル</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
